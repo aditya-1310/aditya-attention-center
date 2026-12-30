@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T02:09:00+05:30",
+  "updatedAt": "2026-12-31T03:52:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 5,
-    "captchaBlockedCount": 4,
+    "captchaBlockedCount": 3,
     "atsPendingCount": 14,
     "trackerTotal": 1136,
-    "submittedTonight": 23
+    "submittedTonight": 24
   },
   "urgent": [
     {
@@ -116,7 +116,7 @@
       "role": "Software Engineer I (Bangalore)",
       "comp": "15-30 LPA",
       "blockerType": "CAPTCHA",
-      "blocker": "Pre-filled & resume uploaded; blocked by reCAPTCHA Enterprise on Ashby.",
+      "blocker": "Open & pre-filled in dedicated Chrome (9223) with resume uploaded; solve reCAPTCHA and click Submit.",
       "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6/application"
     },
     {
@@ -125,17 +125,8 @@
       "role": "Customer Experience Intern (Technical AI/API, Bengaluru)",
       "comp": "40k/mo",
       "blockerType": "CAPTCHA",
-      "blocker": "Pre-filled & resume uploaded; blocked by reCAPTCHA Enterprise on Ashby.",
+      "blocker": "Open & pre-filled in dedicated Chrome (9223) with resume uploaded; solve reCAPTCHA and click Submit.",
       "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e/application"
-    },
-    {
-      "id": "TG-7378",
-      "company": "DataOrigin.ai",
-      "role": "AI Software Engineer (Gurugram)",
-      "comp": "10-15 LPA",
-      "blockerType": "Form step",
-      "blocker": "Pre-filled & resume uploaded; select Immediate in joining dropdown and submit.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMCo-ifomQpIon_irXiDj92sWN3rXGOKIGHuJkhK47BTSY6g/viewform"
     },
     {
       "id": "TG-7359",
@@ -274,6 +265,7 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "TG-7378", "company": "DataOrigin.ai", "role": "AI Software Engineer (Gurugram)", "comp": "10-15 LPA", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
     { "id": "SPARK-FU", "company": "Sparkonomy", "role": "Founding Engineer - Backend & Data (Quick Screen Form)", "comp": "Full-Time Remote", "channel": "Wellfound -> Google Form", "date": "2026-12-31" },
     { "id": "HELIOS-FU", "company": "Helios Tech Labs", "role": "Full Stack Developer Intern (Follow-up Form)", "comp": "Intern", "channel": "Gmail -> Google Form", "date": "2026-12-31" },
     { "id": "TG-7547", "company": "AMD", "role": "Software Engineer (2026, Bangalore)", "comp": "35-50 LPA", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
