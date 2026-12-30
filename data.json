@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T03:52:00+05:30",
+  "updatedAt": "2026-12-31T04:01:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 5,
     "captchaBlockedCount": 3,
-    "atsPendingCount": 14,
+    "atsPendingCount": 12,
     "trackerTotal": 1136,
-    "submittedTonight": 24
+    "submittedTonight": 25
   },
   "urgent": [
     {
@@ -192,21 +192,12 @@
       "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251/apply"
     },
     {
-      "id": "TG-7263",
-      "company": "Lexsi Labs",
-      "role": "Software Engineer (Mumbai)",
-      "comp": "20-45 LPA",
-      "blockerType": "External ATS",
-      "blocker": "Screenloop portal queued.",
-      "url": "https://app.screenloop.com/careers/aryaxai/job_posts/6612?tab=application_form"
-    },
-    {
       "id": "TG-7262",
       "company": "Lexsi Labs",
       "role": "AI Agent Intern (Mumbai / Remote)",
       "comp": "50k/mo",
       "blockerType": "External ATS",
-      "blocker": "Screenloop portal queued.",
+      "blocker": "Open & pre-filled in dedicated Chrome (9223); check remaining fields and submit.",
       "url": "https://app.screenloop.com/careers/aryaxai/job_posts/8648?tab=application_form"
     },
     {
@@ -246,15 +237,6 @@
       "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=RW1SVBypWkWgI0mVHs6qpTfQC4Dk17RGj03hZ97ytTlUMVZBRzhXNFgyVjJXV1g0TzNUMDJDMjczNS4u&route=shorturl"
     },
     {
-      "id": "TG-7440",
-      "company": "ADIIVA",
-      "role": "AI/ML Intern (Bengaluru)",
-      "comp": "30k/mo",
-      "blockerType": "External ATS",
-      "blocker": "Tally form queued.",
-      "url": "https://tally.so/r/jeLeRY"
-    },
-    {
       "id": "TG-7268",
       "company": "Wadhwani AI",
       "role": "Software Development Engineer - I (Delhi)",
@@ -265,6 +247,7 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "TG-7440", "company": "ADIIVA", "role": "AI/ML Intern (Bengaluru, 30k/mo)", "comp": "30k/mo", "channel": "Telegram -> Tally Form", "date": "2026-12-31" },
     { "id": "TG-7378", "company": "DataOrigin.ai", "role": "AI Software Engineer (Gurugram)", "comp": "10-15 LPA", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
     { "id": "SPARK-FU", "company": "Sparkonomy", "role": "Founding Engineer - Backend & Data (Quick Screen Form)", "comp": "Full-Time Remote", "channel": "Wellfound -> Google Form", "date": "2026-12-31" },
     { "id": "HELIOS-FU", "company": "Helios Tech Labs", "role": "Full Stack Developer Intern (Follow-up Form)", "comp": "Intern", "channel": "Gmail -> Google Form", "date": "2026-12-31" },
