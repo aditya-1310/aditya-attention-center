@@ -1,0 +1,293 @@
+{
+  "updatedAt": "2026-12-31T02:09:00+05:30",
+  "owner": "Aditya Bhadade",
+  "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
+  "stats": {
+    "urgentCount": 5,
+    "captchaBlockedCount": 4,
+    "atsPendingCount": 14,
+    "trackerTotal": 1136,
+    "submittedTonight": 23
+  },
+  "urgent": [
+    {
+      "id": "urg-save8-followup",
+      "company": "Save8",
+      "role": "Backend Developer (Node.js / NestJS) & AI Engineer",
+      "category": "Interview",
+      "source": "Wellfound & Flowmingo",
+      "received": "30 Dec, 22:45 IST",
+      "summary": "Tushar Jaiswal followed up because you haven't replied yet after both applications were accepted. Both 30-minute Flowmingo AI interview invitations arrived at 05:46 & 05:47 IST.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#search/Save8+OR+Flowmingo",
+      "secondaryLabel": "Open Wellfound messages",
+      "secondaryUrl": "https://wellfound.com/jobs/messages",
+      "status": "Needs reply"
+    },
+    {
+      "id": "urg-sparkonomy",
+      "company": "Sparkonomy",
+      "role": "Founding Engineer - Backend and Data",
+      "category": "Follow-up form",
+      "source": "Wellfound (Priyansh Goel)",
+      "received": "29 Dec, 16:09 IST",
+      "summary": "Priyansh Goel accepted your application and asked to complete the 'How to apply' quick screen form in the JD. Auto-submitted cleanly at 02:08 IST; they review within 1 working day before sending the 30-min Leadership & Culture Round booking link.",
+      "actionLabel": "Open Gmail invite",
+      "actionUrl": "https://mail.google.com/mail/u/0/#inbox/FMfcgzQjhdhgbpcplWFcHGSQMSqlJhJB",
+      "secondaryLabel": "Open Wellfound messages",
+      "secondaryUrl": "https://wellfound.com/jobs/messages",
+      "status": "Auto-submitted"
+    },
+    {
+      "id": "urg-learntube",
+      "company": "LearnTube.ai (backed by Google)",
+      "role": "AI Software Engineer (20-50 LPA)",
+      "category": "Interview",
+      "source": "Wellfound & Gmail",
+      "received": "28 Dec",
+      "summary": "Application accepted via Wellfound (Kanchan V). Aarush sent the next-step message for a 22-minute interview/screening.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#search/LearnTube",
+      "secondaryLabel": "Open Wellfound messages",
+      "secondaryUrl": "https://wellfound.com/jobs/messages",
+      "status": "Next step open"
+    },
+    {
+      "id": "urg-begun",
+      "company": "Team Begun",
+      "role": "AI-Native Developer Panel",
+      "category": "Interview",
+      "source": "Gmail",
+      "received": "30 Dec, 02:24 IST",
+      "summary": "Next step is a 15-minute conversation with the Begun voice agent to evaluate your engineering background.",
+      "actionLabel": "Open Gmail invite",
+      "actionUrl": "https://mail.google.com/mail/u/0/#search/Begun",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "status": "15-min call"
+    },
+    {
+      "id": "urg-weblife",
+      "company": "WebLife Stores",
+      "role": "Associate Software Engineer",
+      "category": "Recruiter reply",
+      "source": "Gmail (allintalent)",
+      "received": "28 Dec",
+      "summary": "Recruiter requested a few additional details to move your Associate Software Engineer application forward.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#search/WebLife",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "status": "Send details"
+    },
+    {
+      "id": "urg-writerslabs",
+      "company": "WritersLabs",
+      "role": "Technical / English Onboarding",
+      "category": "Assessment",
+      "source": "Gmail",
+      "received": "30 Dec, 00:44 IST",
+      "summary": "Passed the English Language Test. Three remaining onboarding checks are ready in your account.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#search/WritersLabs",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "status": "Next step open"
+    },
+    {
+      "id": "urg-helios-done",
+      "company": "Helios Tech Labs",
+      "role": "Full Stack Developer Intern",
+      "category": "Follow-up form",
+      "source": "Gmail (Kanika Sharma)",
+      "received": "30 Dec, 15:15 IST",
+      "summary": "HR sent a follow-up Google Form to proceed. Auto-submitted cleanly at 02:02 IST ('Your response has been recorded').",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#inbox/QgrcJHrnrmgFkwMvtQkgQJCshstpcvpgVpB",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "status": "Auto-submitted"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "TG-7397",
+      "company": "AiPrise",
+      "role": "Software Engineer I (Bangalore)",
+      "comp": "15-30 LPA",
+      "blockerType": "CAPTCHA",
+      "blocker": "Pre-filled & resume uploaded; blocked by reCAPTCHA Enterprise on Ashby.",
+      "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6/application"
+    },
+    {
+      "id": "TG-7349",
+      "company": "Sarvam AI",
+      "role": "Customer Experience Intern (Technical AI/API, Bengaluru)",
+      "comp": "40k/mo",
+      "blockerType": "CAPTCHA",
+      "blocker": "Pre-filled & resume uploaded; blocked by reCAPTCHA Enterprise on Ashby.",
+      "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e/application"
+    },
+    {
+      "id": "TG-7378",
+      "company": "DataOrigin.ai",
+      "role": "AI Software Engineer (Gurugram)",
+      "comp": "10-15 LPA",
+      "blockerType": "Form step",
+      "blocker": "Pre-filled & resume uploaded; select Immediate in joining dropdown and submit.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfMCo-ifomQpIon_irXiDj92sWN3rXGOKIGHuJkhK47BTSY6g/viewform"
+    },
+    {
+      "id": "TG-7359",
+      "company": "Exostar",
+      "role": "Software Engineer Intern (Bangalore)",
+      "comp": "35-40k/mo",
+      "blockerType": "Portal UI",
+      "blocker": "UltiPro portal rendered blank in automated Chrome; open directly to apply.",
+      "url": "https://recruiting.ultipro.com/EXO1000EXO/JobBoard/a74089e3-a720-eb42-08c6-31c7d206b3ea/OpportunityDetail?opportunityId=252a34e9-2593-4b2c-9033-c27b5487f28d"
+    },
+    {
+      "id": "TG-7546",
+      "company": "Red Hat",
+      "role": "Associate Software Engineer (2026, Pune)",
+      "comp": "15-20 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Workday portal queued for ATS batch or direct apply.",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139/apply"
+    },
+    {
+      "id": "TG-7543",
+      "company": "Red Hat",
+      "role": "Associate Data Scientist - AI & Data (2026, Pune)",
+      "comp": "15-20 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Workday portal queued for ATS batch or direct apply.",
+      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138/apply"
+    },
+    {
+      "id": "TG-7380",
+      "company": "PhonePe",
+      "role": "Site Reliability Engineer (Bangalore)",
+      "comp": "15-25 LPA",
+      "blockerType": "External ATS",
+      "blocker": "SmartRecruiters portal queued.",
+      "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/PHONEPELIMITED/publication/fbda74ed-a8c2-4929-a960-f6474c811321?dcr_ci=PHONEPELIMITED"
+    },
+    {
+      "id": "TG-7368",
+      "company": "ACI Worldwide",
+      "role": "Associate Software Engineer (Bangalore / Pune)",
+      "comp": "80k-1.2L/mo",
+      "blockerType": "External ATS",
+      "blocker": "Oracle Cloud portal queued.",
+      "url": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224"
+    },
+    {
+      "id": "TG-7491",
+      "company": "Weekday AI",
+      "role": "Software Engineer I (Bengaluru)",
+      "comp": "10-20 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Workable portal queued.",
+      "url": "https://apply.workable.com/weekday-1/j/110291CA36/apply/"
+    },
+    {
+      "id": "TG-7494",
+      "company": "JLL",
+      "role": "Tech & AI Automation Intern (Gurugram)",
+      "comp": "40k/mo",
+      "blockerType": "External ATS",
+      "blocker": "Workday portal queued.",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251/apply"
+    },
+    {
+      "id": "TG-7263",
+      "company": "Lexsi Labs",
+      "role": "Software Engineer (Mumbai)",
+      "comp": "20-45 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Screenloop portal queued.",
+      "url": "https://app.screenloop.com/careers/aryaxai/job_posts/6612?tab=application_form"
+    },
+    {
+      "id": "TG-7262",
+      "company": "Lexsi Labs",
+      "role": "AI Agent Intern (Mumbai / Remote)",
+      "comp": "50k/mo",
+      "blockerType": "External ATS",
+      "blocker": "Screenloop portal queued.",
+      "url": "https://app.screenloop.com/careers/aryaxai/job_posts/8648?tab=application_form"
+    },
+    {
+      "id": "TG-7370",
+      "company": "Spyne",
+      "role": "Software Product Builder (Gurugram)",
+      "comp": "15-25 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Company ATS portal queued.",
+      "url": "https://careers.spyne.ai/jobs/product-builder-b6c12c"
+    },
+    {
+      "id": "TG-7544",
+      "company": "Think41",
+      "role": "Software Full Stack Engineering Intern (Bengaluru)",
+      "comp": "30k/mo",
+      "blockerType": "External ATS",
+      "blocker": "Recruit41 portal queued.",
+      "url": "https://think41.recruit41.com/public/job/2459-full-stack-engineering-interns"
+    },
+    {
+      "id": "TG-7492",
+      "company": "Revvity",
+      "role": "Software Web Intern (Mumbai)",
+      "comp": "30-40k/mo",
+      "blockerType": "External ATS",
+      "blocker": "Workday portal queued.",
+      "url": "https://revvity.wd103.myworkdayjobs.com/en-GB/External/job/Mumbai/Intern---Ecommerce_JR-045473/apply"
+    },
+    {
+      "id": "TG-7464",
+      "company": "Vivriti NEXT",
+      "role": "Software Developer / SRE / Data Engineer",
+      "comp": "6.5-22 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Microsoft Form queued.",
+      "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=RW1SVBypWkWgI0mVHs6qpTfQC4Dk17RGj03hZ97ytTlUMVZBRzhXNFgyVjJXV1g0TzNUMDJDMjczNS4u&route=shorturl"
+    },
+    {
+      "id": "TG-7440",
+      "company": "ADIIVA",
+      "role": "AI/ML Intern (Bengaluru)",
+      "comp": "30k/mo",
+      "blockerType": "External ATS",
+      "blocker": "Tally form queued.",
+      "url": "https://tally.so/r/jeLeRY"
+    },
+    {
+      "id": "TG-7268",
+      "company": "Wadhwani AI",
+      "role": "Software Development Engineer - I (Delhi)",
+      "comp": "8-12 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Zoho Recruit portal queued.",
+      "url": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000007335220/Software-Development-Engineer---I"
+    }
+  ],
+  "recentSubmitted": [
+    { "id": "SPARK-FU", "company": "Sparkonomy", "role": "Founding Engineer - Backend & Data (Quick Screen Form)", "comp": "Full-Time Remote", "channel": "Wellfound -> Google Form", "date": "2026-12-31" },
+    { "id": "HELIOS-FU", "company": "Helios Tech Labs", "role": "Full Stack Developer Intern (Follow-up Form)", "comp": "Intern", "channel": "Gmail -> Google Form", "date": "2026-12-31" },
+    { "id": "TG-7547", "company": "AMD", "role": "Software Engineer (2026, Bangalore)", "comp": "35-50 LPA", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
+    { "id": "TG-7538", "company": "Leading Bird Company", "role": "Software Engineer Intern (AI/Full-Stack, Remote)", "comp": "75k/mo", "channel": "Telegram -> Wellfound", "date": "2026-12-31" },
+    { "id": "TG-7517", "company": "Neoflo", "role": "Forward Deployed Engineer (Bengaluru)", "comp": "20-50 LPA", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
+    { "id": "LI-WM-01", "company": "Wisemonk", "role": "Agentic AI Developer (Remote India)", "comp": "24 LPA", "channel": "LinkedIn Feed -> Gmail", "date": "2026-12-31" },
+    { "id": "TG-7550", "company": "PocketFM", "role": "AI Growth Intern (AI Pipelines, Bengaluru)", "comp": "50-60k/mo", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
+    { "id": "LI-DUB-01", "company": "Godubdub (dubdub)", "role": "AI Intern (Bangalore / Remote)", "comp": "50k/mo", "channel": "LinkedIn Feed -> Gmail", "date": "2026-12-31" },
+    { "id": "TG-7529", "company": "Tata Technologies", "role": "Frontend (React/TS) & Backend (Python/Java)", "comp": "10-35 LPA", "channel": "Telegram -> Gmail", "date": "2026-12-31" },
+    { "id": "TG-7474", "company": "BigByte IT Solutions", "role": "Data Engineer - Databricks (Remote)", "comp": "10-25 LPA", "channel": "Telegram -> Gmail", "date": "2026-12-31" },
+    { "id": "TG-7521", "company": "Growel Softech", "role": "Associate Software Analyst (Mumbai)", "comp": "35-70k/mo", "channel": "Telegram -> Gmail", "date": "2026-12-31" },
+    { "id": "TG-7497", "company": "IAIRO", "role": "Software Engineering Intern (Gujarat)", "comp": "40k/mo", "channel": "Telegram -> Gmail", "date": "2026-12-31" },
+    { "id": "TG-7466", "company": "Kalvium", "role": "Software Engineer Intern (Bengaluru)", "comp": "25k/mo + 8.5 LPA PPO", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
+    { "id": "MS-2449", "company": "Livekeeping", "role": "QA Testing Intern (Delhi NCR)", "comp": "20-35k/mo", "channel": "Mentorsetu -> Google Form", "date": "2026-12-31" },
+    { "id": "MS-2451", "company": "ITBS", "role": "Software / Full-Stack Engineer (2026)", "comp": "Full-Time", "channel": "Mentorsetu -> Google Form", "date": "2026-12-31" }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attention Center, Aditya Bhadade</title>
+  <meta name="description" content="Live job-hunt action queue for Aditya Bhadade covering recruiter replies, interview invites, and pending portals.">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="brand-group">
+        <a class="brand" href="./">Attention Center</a>
+        <span class="updated-meta" id="updated-meta">Synced 31 Dec, 02:09 IST</span>
+      </div>
+      <div class="topbar-actions">
+        <a class="btn btn--card" id="tracker-link" href="https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784" target="_blank" rel="noopener noreferrer">Open tracker</a>
+        <a class="btn btn--ink" href="https://mail.google.com/mail/u/0/#inbox" target="_blank" rel="noopener noreferrer">Open Gmail</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell main-content">
+    <section class="summary-strip" aria-label="Pipeline counts">
+      <div class="stat-cell">
+        <span class="stat-label">Needs your reply</span>
+        <strong class="stat-value fig" id="stat-urgent">5</strong>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-label">CAPTCHA or UI wall</span>
+        <strong class="stat-value fig" id="stat-captcha">4</strong>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-label">External ATS queued</span>
+        <strong class="stat-value fig" id="stat-ats">14</strong>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-label">Submitted tonight</span>
+        <strong class="stat-value fig" id="stat-tonight">23</strong>
+      </div>
+      <div class="stat-cell">
+        <span class="stat-label">Total tracked</span>
+        <strong class="stat-value fig" id="stat-total">1,136</strong>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="Action queue">
+      <div class="toolbar">
+        <nav class="groove-tabs" role="tablist" aria-label="Queue sections">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab="urgent">Needs attention</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="blocked">Blocked &amp; portals</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="submitted">Submitted tonight</button>
+        </nav>
+
+        <div class="toolbar-controls">
+          <label class="sr-only" for="search-input">Filter by company or role</label>
+          <input id="search-input" class="search-input" type="search" placeholder="Filter company, role, or blocker" autocomplete="off">
+          <label class="toggle-done">
+            <input type="checkbox" id="show-done">
+            <span>Show handled</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="state-loading" class="state-box" hidden>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+        <div class="skeleton-row"></div>
+      </div>
+
+      <div id="state-error" class="state-box" hidden>
+        <p class="state-title">Could not load the latest queue.</p>
+        <p class="state-desc">Check your connection and reload to fetch the latest snapshot.</p>
+        <button type="button" class="btn btn--card" id="retry-btn">Try again</button>
+      </div>
+
+      <div id="state-empty" class="state-box" hidden>
+        <p class="state-title">Nothing left in this view.</p>
+        <p class="state-desc">Clear your search filter or toggle handled items to review completed rows.</p>
+        <button type="button" class="btn btn--card" id="reset-filter-btn">Reset filters</button>
+      </div>
+
+      <div class="ledger-wrap" id="ledger-wrap">
+        <table class="ledger" id="ledger-table">
+          <thead id="ledger-head">
+            <tr>
+              <th scope="col">Company &amp; role</th>
+              <th scope="col">What happened</th>
+              <th scope="col">Status</th>
+              <th scope="col" class="col-actions">Action</th>
+            </tr>
+          </thead>
+          <tbody id="ledger-body">
+            <tr>
+              <td>
+                <div class="cell-primary">Save8</div>
+                <div class="cell-sub">Backend Developer (Node.js / NestJS) &amp; AI Engineer</div>
+              </td>
+              <td>Tushar Jaiswal followed up after both applications were accepted. Flowmingo AI interview links are in Gmail.</td>
+              <td><span class="tag tag--urgent">Needs reply</span></td>
+              <td class="col-actions">
+                <a class="btn btn--ink btn--sm" href="https://mail.google.com/mail/u/0/#search/Save8+OR+Flowmingo" target="_blank" rel="noopener noreferrer">Open Gmail thread</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="cell-primary">Sparkonomy</div>
+                <div class="cell-sub">Founding Engineer - Backend and Data</div>
+              </td>
+              <td>Priyansh Goel accepted your application on Wellfound and invited you to schedule an interview.</td>
+              <td><span class="tag tag--urgent">Schedule interview</span></td>
+              <td class="col-actions">
+                <a class="btn btn--ink btn--sm" href="https://mail.google.com/mail/u/0/#search/Sparkonomy" target="_blank" rel="noopener noreferrer">Open Gmail invite</a>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="cell-primary">LearnTube.ai (backed by Google)</div>
+                <div class="cell-sub">AI Software Engineer (20-50 LPA)</div>
+              </td>
+              <td>Accepted via Wellfound; Aarush sent next-step screening details.</td>
+              <td><span class="tag tag--urgent">Next step open</span></td>
+              <td class="col-actions">
+                <a class="btn btn--ink btn--sm" href="https://mail.google.com/mail/u/0/#search/LearnTube" target="_blank" rel="noopener noreferrer">Open Gmail thread</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="undo-toast" role="status" aria-live="polite" hidden>
+    <span id="toast-msg">Marked handled.</span>
+    <button type="button" class="toast-undo" id="toast-undo-btn">Undo</button>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
