@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T04:02:30+05:30",
+  "updatedAt": "2026-12-31T04:34:30+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 5,
     "captchaBlockedCount": 3,
-    "atsPendingCount": 11,
+    "atsPendingCount": 9,
     "trackerTotal": 1136,
-    "submittedTonight": 26
+    "submittedTonight": 28
   },
   "urgent": [
     {
@@ -138,24 +138,6 @@
       "url": "https://recruiting.ultipro.com/EXO1000EXO/JobBoard/a74089e3-a720-eb42-08c6-31c7d206b3ea/OpportunityDetail?opportunityId=252a34e9-2593-4b2c-9033-c27b5487f28d"
     },
     {
-      "id": "TG-7546",
-      "company": "Red Hat",
-      "role": "Associate Software Engineer (2026, Pune)",
-      "comp": "15-20 LPA",
-      "blockerType": "External ATS",
-      "blocker": "Workday portal queued for ATS batch or direct apply.",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Software-Engineer_R-061139/apply"
-    },
-    {
-      "id": "TG-7543",
-      "company": "Red Hat",
-      "role": "Associate Data Scientist - AI & Data (2026, Pune)",
-      "comp": "15-20 LPA",
-      "blockerType": "External ATS",
-      "blocker": "Workday portal queued for ATS batch or direct apply.",
-      "url": "https://redhat.wd5.myworkdayjobs.com/en-US/Jobs/job/Pune---Tower-6/Apprentice---Associate-Data-Scientist--AI---Data-_R-061138/apply"
-    },
-    {
       "id": "TG-7380",
       "company": "PhonePe",
       "role": "Site Reliability Engineer (Bangalore)",
@@ -238,6 +220,8 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "TG-7546", "company": "Red Hat", "role": "Apprentice - Associate Software Engineer (R-061139, Pune)", "comp": "15-20 LPA", "channel": "Telegram -> Workday", "date": "2026-12-31" },
+    { "id": "TG-7543", "company": "Red Hat", "role": "Apprentice - Associate Data Scientist AI & Data (R-061138, Pune)", "comp": "15-20 LPA", "channel": "Telegram -> Workday", "date": "2026-12-31" },
     { "id": "TG-7262", "company": "Lexsi Labs (AryaXAI)", "role": "AI Agent Engineer Intern (Mumbai / Remote)", "comp": "50k/mo", "channel": "Telegram -> Screenloop", "date": "2026-12-31" },
     { "id": "TG-7440", "company": "ADIIVA", "role": "AI/ML Intern (Bengaluru, 30k/mo)", "comp": "30k/mo", "channel": "Telegram -> Tally Form", "date": "2026-12-31" },
     { "id": "TG-7378", "company": "DataOrigin.ai", "role": "AI Software Engineer (Gurugram)", "comp": "10-15 LPA", "channel": "Telegram -> Google Form", "date": "2026-12-31" },
