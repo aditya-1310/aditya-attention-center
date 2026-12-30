@@ -1,5 +1,10 @@
 (() => {
   const STORAGE_KEY = 'aditya_attention_handled_v1';
+  const THEME_KEY = 'aditya_attention_theme_v1';
+  const savedTheme = localStorage.getItem(THEME_KEY) || 'dark';
+  if (savedTheme === 'light') document.documentElement.setAttribute('data-theme', 'light');
+  else document.documentElement.removeAttribute('data-theme');
+
   const state = {
     data: null,
     tab: new URLSearchParams(location.search).get('tab') || 'urgent',
@@ -31,7 +36,28 @@
     toast: document.getElementById('undo-toast'),
     toastMsg: document.getElementById('toast-msg'),
     toastUndo: document.getElementById('toast-undo-btn'),
+    themeToggle: document.getElementById('theme-toggle'),
   };
+
+  function syncThemeButton() {
+    if (!els.themeToggle) return;
+    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+    els.themeToggle.textContent = isLight ? 'Dark mode' : 'Light mode';
+  }
+  syncThemeButton();
+  if (els.themeToggle) {
+    els.themeToggle.addEventListener('click', () => {
+      const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+      if (isLight) {
+        document.documentElement.removeAttribute('data-theme');
+        localStorage.setItem(THEME_KEY, 'dark');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'light');
+        localStorage.setItem(THEME_KEY, 'light');
+      }
+      syncThemeButton();
+    });
+  }
 
   let toastTimer = null;
 
