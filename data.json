@@ -1,15 +1,43 @@
 {
-  "updatedAt": "2026-12-31T04:34:30+05:30",
+  "updatedAt": "2026-12-31T10:03:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
-    "urgentCount": 5,
-    "captchaBlockedCount": 3,
-    "atsPendingCount": 9,
-    "trackerTotal": 1136,
-    "submittedTonight": 28
+    "urgentCount": 6,
+    "captchaBlockedCount": 2,
+    "atsPendingCount": 6,
+    "trackerTotal": 1135,
+    "submittedTonight": 32
   },
   "urgent": [
+    {
+      "id": "urg-begun-matches",
+      "company": "Team Begun (Applied Scientist + 2 Matched Roles)",
+      "role": "AI Engineer ($200/hr) Follow-up & Applied Scientist",
+      "category": "Interview",
+      "source": "Gmail",
+      "received": "31 Dec, 03:00 & 03:47 IST",
+      "summary": "After your AI Engineer ($200/hr) interview, Begun surfaced 2 new matched opportunities (03:00 IST) AND sent a 15-min next-step call invite for Applied Scientist (03:47 IST).",
+      "actionLabel": "Open Applied Scientist",
+      "actionUrl": "https://mail.google.com/mail/u/0/#inbox/1a2c90745853b0d3",
+      "secondaryLabel": "Open 2 matched roles",
+      "secondaryUrl": "https://mail.google.com/mail/u/0/#inbox/1a2c8cee8d0e7956",
+      "status": "Needs reply"
+    },
+    {
+      "id": "urg-skycreation",
+      "company": "Sky Creation Interior",
+      "role": "Full-Stack Developer Intern (AI & Web)",
+      "category": "Offer / Terms",
+      "source": "Gmail",
+      "received": "31 Dec, 01:14 IST",
+      "summary": "Sent 'Revised Internship Terms - Full-Stack Developer Intern | Sky Creation'. Review terms and reply if interested.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#inbox/1a2c87b7963aebfa",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "status": "Review terms"
+    },
     {
       "id": "urg-save8-followup",
       "company": "Save8",
@@ -51,20 +79,6 @@
       "secondaryLabel": "Open Wellfound messages",
       "secondaryUrl": "https://wellfound.com/jobs/messages",
       "status": "Next step open"
-    },
-    {
-      "id": "urg-begun",
-      "company": "Team Begun",
-      "role": "AI-Native Developer Panel",
-      "category": "Interview",
-      "source": "Gmail",
-      "received": "30 Dec, 02:24 IST",
-      "summary": "Next step is a 15-minute conversation with the Begun voice agent to evaluate your engineering background.",
-      "actionLabel": "Open Gmail invite",
-      "actionUrl": "https://mail.google.com/mail/u/0/#search/Begun",
-      "secondaryLabel": "",
-      "secondaryUrl": "",
-      "status": "15-min call"
     },
     {
       "id": "urg-weblife",
@@ -116,17 +130,8 @@
       "role": "Software Engineer I (Bangalore)",
       "comp": "15-30 LPA",
       "blockerType": "CAPTCHA",
-      "blocker": "Open & pre-filled in dedicated Chrome (9223) with resume uploaded; solve reCAPTCHA and click Submit.",
+      "blocker": "Blocked by reCAPTCHA Enterprise on Ashby.",
       "url": "https://jobs.ashbyhq.com/aiprise/3763c791-a387-4078-9ca4-00cbfbf9b1a6/application"
-    },
-    {
-      "id": "TG-7349",
-      "company": "Sarvam AI",
-      "role": "Customer Experience Intern (Technical AI/API, Bengaluru)",
-      "comp": "40k/mo",
-      "blockerType": "CAPTCHA",
-      "blocker": "Open & pre-filled in dedicated Chrome (9223) with resume uploaded; solve reCAPTCHA and click Submit.",
-      "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e/application"
     },
     {
       "id": "TG-7359",
@@ -156,24 +161,6 @@
       "url": "https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20224"
     },
     {
-      "id": "TG-7491",
-      "company": "Weekday AI",
-      "role": "Software Engineer I (Bengaluru)",
-      "comp": "10-20 LPA",
-      "blockerType": "External ATS",
-      "blocker": "Workable portal queued.",
-      "url": "https://apply.workable.com/weekday-1/j/110291CA36/apply/"
-    },
-    {
-      "id": "TG-7494",
-      "company": "JLL",
-      "role": "Tech & AI Automation Intern (Gurugram)",
-      "comp": "40k/mo",
-      "blockerType": "External ATS",
-      "blocker": "Workday portal queued.",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251/apply"
-    },
-    {
       "id": "TG-7370",
       "company": "Spyne",
       "role": "Software Product Builder (Gurugram)",
@@ -181,15 +168,6 @@
       "blockerType": "External ATS",
       "blocker": "Company ATS portal queued.",
       "url": "https://careers.spyne.ai/jobs/product-builder-b6c12c"
-    },
-    {
-      "id": "TG-7544",
-      "company": "Think41",
-      "role": "Software Full Stack Engineering Intern (Bengaluru)",
-      "comp": "30k/mo",
-      "blockerType": "External ATS",
-      "blocker": "Recruit41 portal queued.",
-      "url": "https://think41.recruit41.com/public/job/2459-full-stack-engineering-interns"
     },
     {
       "id": "TG-7492",
@@ -220,6 +198,10 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "TG-7494", "company": "JLL", "role": "Intern - Tech & AI Automation (REQ557251, Gurugram)", "comp": "40k/mo", "channel": "Telegram -> Workday (Confirmed)", "date": "2026-12-31" },
+    { "id": "TG-7491", "company": "Weekday AI", "role": "Software Engineer I (Bengaluru)", "comp": "10-20 LPA", "channel": "Telegram -> Workable (Confirmed)", "date": "2026-12-31" },
+    { "id": "TG-7349", "company": "Sarvam AI", "role": "Customer Experience Intern (Bengaluru)", "comp": "40k/mo", "channel": "Telegram -> Ashby (Confirmed)", "date": "2026-12-31" },
+    { "id": "TG-7544", "company": "Think41", "role": "Full Stack Engineering Intern (Bengaluru)", "comp": "30k/mo", "channel": "Telegram -> Recruit41 (Confirmed)", "date": "2026-12-31" },
     { "id": "TG-7546", "company": "Red Hat", "role": "Apprentice - Associate Software Engineer (R-061139, Pune)", "comp": "15-20 LPA", "channel": "Telegram -> Workday", "date": "2026-12-31" },
     { "id": "TG-7543", "company": "Red Hat", "role": "Apprentice - Associate Data Scientist AI & Data (R-061138, Pune)", "comp": "15-20 LPA", "channel": "Telegram -> Workday", "date": "2026-12-31" },
     { "id": "TG-7262", "company": "Lexsi Labs (AryaXAI)", "role": "AI Agent Engineer Intern (Mumbai / Remote)", "comp": "50k/mo", "channel": "Telegram -> Screenloop", "date": "2026-12-31" },
