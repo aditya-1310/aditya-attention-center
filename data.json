@@ -1,15 +1,43 @@
 {
-  "updatedAt": "2026-12-31T14:11:00+05:30",
+  "updatedAt": "2027-01-01T01:15:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
-    "urgentCount": 6,
-    "captchaBlockedCount": 5,
-    "atsPendingCount": 6,
-    "trackerTotal": 1151,
-    "submittedTonight": 43
+    "urgentCount": 8,
+    "captchaBlockedCount": 6,
+    "atsPendingCount": 14,
+    "trackerTotal": 1179,
+    "submittedTonight": 18
   },
   "urgent": [
+    {
+      "id": "urg-biolab-task",
+      "company": "BioLab.run",
+      "role": "Bioinformatics / Software Engineering Internship",
+      "category": "Assignment",
+      "source": "Gmail",
+      "received": "01 Jan, 00:36 IST",
+      "summary": "'Your BioLab.run internship: sign in and choose your task — Your internship starts here. Choose your task.' Open the email and pick your task to begin.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#inbox/1a2cd7f2baa2409a",
+      "secondaryLabel": "",
+      "secondaryUrl": "",
+      "status": "Choose task"
+    },
+    {
+      "id": "urg-volaren-yc",
+      "company": "Volaren (YC F26)",
+      "role": "Software Engineer ($50k-$150k)",
+      "category": "Founder reply",
+      "source": "Y Combinator / Gmail",
+      "received": "31 Dec, 16:04 IST",
+      "summary": "Founder Martin Pestana replied to your YC Work at a Startup application within 2 hours! Open and reply directly.",
+      "actionLabel": "Open Gmail thread",
+      "actionUrl": "https://mail.google.com/mail/u/0/#inbox/1a2cbaaa98b4198c",
+      "secondaryLabel": "Open YC Inbox",
+      "secondaryUrl": "https://www.workatastartup.com/messages",
+      "status": "Founder reply"
+    },
     {
       "id": "urg-begun-matches",
       "company": "Team Begun (Applied Scientist + 2 Matched Roles)",
@@ -125,6 +153,42 @@
   ],
   "blocked": [
     {
+      "id": "MS-2455",
+      "company": "iOPEX",
+      "role": "Trainee - Forward Deployment Engineer (Bangalore)",
+      "comp": "8 LPA",
+      "blockerType": "Form step",
+      "blocker": "Open & pre-filled in dedicated Chrome (9223); enter Aadhaar Number (sensitive PII) and click Submit.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScL6Mjextj8nDyIqWGimc_2cCD1kGdxGyH__FVuEXTeGh6cjA/viewform"
+    },
+    {
+      "id": "TG-7627",
+      "company": "Canonical",
+      "role": "Graduate Software Engineer - Open Source & Linux (Remote, 2026)",
+      "comp": "50-80 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Canonical / Greenhouse portal queued.",
+      "url": "https://canonical.com/careers/8456286/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-remote/application"
+    },
+    {
+      "id": "TG-7581",
+      "company": "Apple",
+      "role": "Technical Analyst - ETS (0-2 yr, Bengaluru)",
+      "comp": "20-25 LPA",
+      "blockerType": "External ATS",
+      "blocker": "Apple Careers portal (Apple ID sign-in).",
+      "url": "https://jobs.apple.com/en-in/details/200702178-0321/technical-analyst-ets"
+    },
+    {
+      "id": "TG-7562",
+      "company": "CloudSEK",
+      "role": "Security Researcher Intern (Bengaluru)",
+      "comp": "40-50k/mo",
+      "blockerType": "External ATS",
+      "blocker": "Greenhouse portal queued.",
+      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004"
+    },
+    {
       "id": "LI-WL-1231-01",
       "company": "Fireblaze AI School",
       "role": "Full Stack Developer (Nagpur)",
@@ -225,6 +289,16 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "TG-7551", "company": "Amazon", "role": "Software Developer (University Grad, 2026, PAN India)", "comp": "Competitive", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
+    { "id": "TG-7596", "company": "FynoLabs", "role": "Member of Technical Staff / RL Researcher (Remote)", "comp": "35-80 LPA", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
+    { "id": "TG-7618", "company": "Maxinor", "role": "Software Engineer (0-2 yr, Bengaluru)", "comp": "8-12 LPA", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
+    { "id": "TG-7566", "company": "Betterhood", "role": "Data Analyst Intern (Bengaluru)", "comp": "15k/mo", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
+    { "id": "TG-7595", "company": "SolvusAI", "role": "AI Engineer (Remote)", "comp": "8-12 LPA", "channel": "Telegram -> Gmail + Resume", "date": "2027-01-01" },
+    { "id": "TG-7609", "company": "SYMSTRUO", "role": "Backend Developer & DevOps (Bengaluru)", "comp": "35-60k/mo", "channel": "Telegram -> Gmail + Resume", "date": "2027-01-01" },
+    { "id": "TG-7604", "company": "InfoPulse Technology", "role": "Node.js Developer (Bengaluru)", "comp": "8-15 LPA", "channel": "Telegram -> Gmail + Resume", "date": "2027-01-01" },
+    { "id": "TG-7605", "company": "Codigo Mantra", "role": "Full Stack Developer (Mohali)", "comp": "30-60k/mo", "channel": "Telegram -> Gmail + Resume", "date": "2027-01-01" },
+    { "id": "TG-7556", "company": "Winfo Solutions", "role": "Oracle Technical Associate (x2, Hyderabad)", "comp": "35-50k/mo", "channel": "Telegram -> Gmail + Resume", "date": "2027-01-01" },
+    { "id": "MS-2458", "company": "RightLadder Technologies", "role": "Full Stack Developer Intern (Remote)", "comp": "20-35k/mo", "channel": "Mentorsetu -> Gmail + Resume", "date": "2027-01-01" },
     { "id": "WF-1231-03", "company": "Vested Finance", "role": "Software Engineer (Remote)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
     { "id": "WF-1231-04", "company": "Actioneer", "role": "Software Engineer (Bengaluru)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
     { "id": "WF-1231-05", "company": "Stealth startup", "role": "Software Engineer Internship (Ahmedabad)", "comp": "Intern", "channel": "Wellfound", "date": "2026-12-31" },
