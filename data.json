@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T14:07:00+05:30",
+  "updatedAt": "2026-12-31T14:11:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 6,
     "captchaBlockedCount": 5,
     "atsPendingCount": 6,
-    "trackerTotal": 1143,
-    "submittedTonight": 35
+    "trackerTotal": 1151,
+    "submittedTonight": 43
   },
   "urgent": [
     {
@@ -225,6 +225,14 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "WF-1231-03", "company": "Vested Finance", "role": "Software Engineer (Remote)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-04", "company": "Actioneer", "role": "Software Engineer (Bengaluru)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-05", "company": "Stealth startup", "role": "Software Engineer Internship (Ahmedabad)", "comp": "Intern", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-06", "company": "Stealth startup", "role": "Software Engineer (Ahmedabad)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-07", "company": "Vitto", "role": "Software Engineer - Full Stack (Pune)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-08", "company": "IDfy - Baldor Technologies", "role": "Software Engineer (Mumbai)", "comp": "8-13 LPA", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-09", "company": "Tonbo Imaging", "role": "System Software Engineer (Bengaluru)", "comp": "Full-Time", "channel": "Wellfound", "date": "2026-12-31" },
+    { "id": "WF-1231-10", "company": "Tonbo Imaging", "role": "Computer Vision Engineer (Bengaluru)", "comp": "$20k-$25k", "channel": "Wellfound", "date": "2026-12-31" },
     { "id": "WF-1231-01", "company": "LearnTube.ai (backed by Google)", "role": "Forward Deployed AI Engineer (LLMs / Agents, Remote)", "comp": "20-50 LPA", "channel": "Wellfound (Confirmed)", "date": "2026-12-31" },
     { "id": "WF-1231-02", "company": "Cypherock Wallet", "role": "Software Engineer (0 yr, Gurgaon)", "comp": "8-15 LPA", "channel": "Wellfound (Confirmed)", "date": "2026-12-31" },
     { "id": "YC-1231-01", "company": "Volaren (YC F26)", "role": "Software Engineer (1+ yr)", "comp": "$50k-$150k", "channel": "YC Work at a Startup", "date": "2026-12-31" },
