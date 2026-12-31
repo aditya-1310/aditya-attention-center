@@ -5,7 +5,7 @@
   "stats": {
     "urgentCount": 6,
     "captchaBlockedCount": 5,
-    "atsPendingCount": 7,
+    "atsPendingCount": 6,
     "trackerTotal": 1140,
     "submittedTonight": 32
   },
@@ -150,15 +150,6 @@
       "blockerType": "CAPTCHA",
       "blocker": "Open & pre-filled in dedicated Chrome (9223); upload resume, check dropdowns, solve reCAPTCHA & click Submit.",
       "url": "https://paypal.eightfold.ai/careers/apply?pid=274923957927&domain=paypal.com"
-    },
-    {
-      "id": "LI-WL-1231-04",
-      "company": "Moody's",
-      "role": "Software Engineer (14049, Bengaluru)",
-      "comp": "Full-Time",
-      "blockerType": "External ATS",
-      "blocker": "SuccessFactors portal requires sign-in (no Google SSO).",
-      "url": "https://career8.successfactors.com/sfcareer/jobreqcareer?jobId=14049&company=MoodysProd"
     },
     {
       "id": "TG-7397",
