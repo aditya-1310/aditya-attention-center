@@ -1,28 +1,42 @@
 {
-  "updatedAt": "2027-01-01T01:15:00+05:30",
+  "updatedAt": "2027-01-01T21:35:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
-    "urgentCount": 8,
-    "captchaBlockedCount": 6,
+    "urgentCount": 9,
+    "captchaBlockedCount": 7,
     "atsPendingCount": 14,
-    "trackerTotal": 1179,
-    "submittedTonight": 18
+    "trackerTotal": 1190,
+    "submittedTonight": 22
   },
   "urgent": [
     {
+      "id": "urg-learntube-fde",
+      "company": "LearnTube.ai (backed by Google)",
+      "role": "Forward Deployed AI Engineer (LLMs / Agents, Remote, 20-50 LPA)",
+      "category": "Accepted",
+      "source": "Wellfound",
+      "received": "01 Jan, 14:00 IST",
+      "summary": "NEW: Application ACCEPTED on Wellfound! Follow up directly in Wellfound Messages and check Gmail for the next-step interview invite.",
+      "actionLabel": "Open Wellfound messages",
+      "actionUrl": "https://wellfound.com/jobs/messages",
+      "secondaryLabel": "Open Gmail search",
+      "secondaryUrl": "https://mail.google.com/mail/u/0/#search/LearnTube",
+      "status": "Accepted!"
+    },
+    {
       "id": "urg-biolab-task",
-      "company": "BioLab.run",
+      "company": "BioLab.run (BL-E0F045C9)",
       "role": "Bioinformatics / Software Engineering Internship",
-      "category": "Assignment",
-      "source": "Gmail",
-      "received": "01 Jan, 00:36 IST",
-      "summary": "'Your BioLab.run internship: sign in and choose your task — Your internship starts here. Choose your task.' Open the email and pick your task to begin.",
+      "category": "Warning",
+      "source": "Gmail / Portal Audit",
+      "received": "01 Jan, 20:57 IST",
+      "summary": "RED FLAG — SKIP RECOMMENDED: Portal inspection uncovered a 12-month internship with Months 1-3 UNPAID, then US$200/mo, 'not yet a registered company', and a funding-dependent start. Left open only for your final confirmation to decline.",
       "actionLabel": "Open Gmail thread",
       "actionUrl": "https://mail.google.com/mail/u/0/#inbox/1a2cd7f2baa2409a",
       "secondaryLabel": "",
       "secondaryUrl": "",
-      "status": "Choose task"
+      "status": "Skip recommended"
     },
     {
       "id": "urg-volaren-yc",
@@ -152,6 +166,15 @@
     }
   ],
   "blocked": [
+    {
+      "id": "LI-WL-0101-05",
+      "company": "Whipl (Workafy)",
+      "role": "Software Engineer (1-3 yr, Fully Remote India, Founder-direct)",
+      "comp": "Full-Time Remote",
+      "blockerType": "SMS OTP",
+      "blocker": "Signed in via Google SSO & pre-filled in dedicated Chrome (9223); enter SMS OTP sent to +91 9168546881 on Workafy and click Submit.",
+      "url": "https://workafy.com/job/software-engineer-1156"
+    },
     {
       "id": "MS-2455",
       "company": "iOPEX",
@@ -289,6 +312,10 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "YC-0101-02", "company": "Elip AI (YC W25)", "role": "Software Engineer Intern (6 mo + PPO, Gurugram / Remote IN)", "comp": "75k/mo", "channel": "YC Work at a Startup + Direct", "date": "2027-01-01" },
+    { "id": "YC-0101-01", "company": "MSPilot (YC F25)", "role": "Junior Software Engineer (New Grad, Remote)", "comp": "$12K-$24K", "channel": "YC Work at a Startup", "date": "2027-01-01" },
+    { "id": "LI-WL-0101-01", "company": "GE HealthCare", "role": "Software Engineer - Early Career (R4049534, Bengaluru)", "comp": "12-28 LPA", "channel": "LinkedIn Watchlist -> Workday", "date": "2027-01-01" },
+    { "id": "LI-FEED-0101-01", "company": "Philips", "role": "Intern - Software Developer (594774, Chennai, React/Python)", "comp": "Intern", "channel": "LinkedIn Feed -> Workday", "date": "2027-01-01" },
     { "id": "TG-7551", "company": "Amazon", "role": "Software Developer (University Grad, 2026, PAN India)", "comp": "Competitive", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
     { "id": "TG-7596", "company": "FynoLabs", "role": "Member of Technical Staff / RL Researcher (Remote)", "comp": "35-80 LPA", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
     { "id": "TG-7618", "company": "Maxinor", "role": "Software Engineer (0-2 yr, Bengaluru)", "comp": "8-12 LPA", "channel": "Telegram -> Google Form", "date": "2027-01-01" },
