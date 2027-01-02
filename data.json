@@ -1,15 +1,29 @@
 {
-  "updatedAt": "2027-01-01T21:35:00+05:30",
+  "updatedAt": "2027-01-02T13:02:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 9,
     "captchaBlockedCount": 7,
     "atsPendingCount": 14,
-    "trackerTotal": 1190,
-    "submittedTonight": 22
+    "trackerTotal": 1206,
+    "submittedTonight": 13
   },
   "urgent": [
+    {
+      "id": "urg-sparkonomy-nudge",
+      "company": "Sparkonomy",
+      "role": "Founding Engineer - Backend and Data (Wellfound Follow-up)",
+      "category": "Recruiter reply",
+      "source": "Wellfound (Priyansh Goel)",
+      "received": "01 Jan, 22:44 IST",
+      "summary": "NEW FOLLOW-UP: Priyansh Goel sent a reminder ('You haven't responded to Sparkonomy after they accepted your application'). We already submitted their quick-screen Google Form on Dec 31 — send a quick reply in Wellfound Messages confirming it's done!",
+      "actionLabel": "Open Wellfound messages",
+      "actionUrl": "https://wellfound.com/jobs/messages",
+      "secondaryLabel": "Open Gmail thread",
+      "secondaryUrl": "https://mail.google.com/mail/u/0/#search/Sparkonomy",
+      "status": "Reply needed"
+    },
     {
       "id": "urg-learntube-fde",
       "company": "LearnTube.ai (backed by Google)",
@@ -167,13 +181,22 @@
   ],
   "blocked": [
     {
-      "id": "LI-WL-0101-05",
-      "company": "Whipl (Workafy)",
-      "role": "Software Engineer (1-3 yr, Fully Remote India, Founder-direct)",
-      "comp": "Full-Time Remote",
-      "blockerType": "SMS OTP",
-      "blocker": "Signed in via Google SSO & pre-filled in dedicated Chrome (9223); enter SMS OTP sent to +91 9168546881 on Workafy and click Submit.",
-      "url": "https://workafy.com/job/software-engineer-1156"
+      "id": "LI-FEED-0102-02",
+      "company": "Accenture",
+      "role": "Web Developer Associate (AIOC-S01677223, Mumbai, 0-2 yr)",
+      "comp": "Full-Time",
+      "blockerType": "Sign-In",
+      "blocker": "Existing Accenture account confirmed for bhadadeaditya1310@gmail.com; Sign-In email pre-filled & tab left open in dedicated Chrome (9223) — enter your Accenture password & submit.",
+      "url": "https://mycareer.accenture.com/?source=careers&JRID=AIOC-S01677223"
+    },
+    {
+      "id": "LI-FEED-0102-01",
+      "company": "IQVIA",
+      "role": "Software Development Engineer 1 (R1585063, Bangalore, Fresher-eligible)",
+      "comp": "Full-Time",
+      "blockerType": "External ATS",
+      "blocker": "IQVIA Workday portal queued from Jan 2 LinkedIn Home Feed.",
+      "url": "https://iqvia.wd1.myworkdayjobs.com/en-GB/IQVIA/job/Bangalore-India/Software-Development-Engineer-1_R1585063"
     },
     {
       "id": "MS-2455",
@@ -257,15 +280,6 @@
       "url": "https://recruiting.ultipro.com/EXO1000EXO/JobBoard/a74089e3-a720-eb42-08c6-31c7d206b3ea/OpportunityDetail?opportunityId=252a34e9-2593-4b2c-9033-c27b5487f28d"
     },
     {
-      "id": "TG-7380",
-      "company": "PhonePe",
-      "role": "Site Reliability Engineer (Bangalore)",
-      "comp": "15-25 LPA",
-      "blockerType": "External ATS",
-      "blocker": "SmartRecruiters portal queued.",
-      "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/PHONEPELIMITED/publication/fbda74ed-a8c2-4929-a960-f6474c811321?dcr_ci=PHONEPELIMITED"
-    },
-    {
       "id": "TG-7368",
       "company": "ACI Worldwide",
       "role": "Associate Software Engineer (Bangalore / Pune)",
@@ -312,6 +326,19 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "LI-WL-0102-01", "company": "Empower", "role": "Engineer Software (R0064129, Remote - Nationwide India, Backend/APIs)", "comp": "10-22 LPA", "channel": "LinkedIn Watchlist -> Workday", "date": "2027-01-02" },
+    { "id": "WF-0102-01", "company": "Vested Finance", "role": "Software Engineer (Remote India)", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-02", "company": "FreightFox", "role": "Java Backend Engineer (0-1 yrs Exp only)", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-03", "company": "Tonbo Imaging Pvt.Ltd", "role": "System Software Engineer", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-04", "company": "IDfy - Baldor Technologies", "role": "Software Engineer", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-05", "company": "Commenda", "role": "Software Engineer - Product", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-06", "company": "QualifyCode", "role": "Software Engineer", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-07", "company": "Manufex", "role": "Software Engineer, ManufexOS", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-08", "company": "Manufex", "role": "AI Engineer, Agents", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-09", "company": "Manufex", "role": "Machine Vision Engineer", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-10", "company": "C42", "role": "Software Engineer", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "LI-WL-0101-05", "company": "Whipl (Workafy)", "role": "Software Engineer (1-3 yr, Fully Remote India)", "comp": "Full-Time Remote", "channel": "Workafy (Confirmed)", "date": "2027-01-02" },
+    { "id": "TG-7380", "company": "PhonePe", "role": "Site Reliability Engineer (1-3 yr, Pune)", "comp": "15-25 LPA", "channel": "SmartRecruiters (Confirmed)", "date": "2027-01-01" },
     { "id": "YC-0101-02", "company": "Elip AI (YC W25)", "role": "Software Engineer Intern (6 mo + PPO, Gurugram / Remote IN)", "comp": "75k/mo", "channel": "YC Work at a Startup + Direct", "date": "2027-01-01" },
     { "id": "YC-0101-01", "company": "MSPilot (YC F25)", "role": "Junior Software Engineer (New Grad, Remote)", "comp": "$12K-$24K", "channel": "YC Work at a Startup", "date": "2027-01-01" },
     { "id": "LI-WL-0101-01", "company": "GE HealthCare", "role": "Software Engineer - Early Career (R4049534, Bengaluru)", "comp": "12-28 LPA", "channel": "LinkedIn Watchlist -> Workday", "date": "2027-01-01" },
