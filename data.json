@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T13:02:00+05:30",
+  "updatedAt": "2027-01-02T14:07:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 9,
     "captchaBlockedCount": 7,
     "atsPendingCount": 14,
-    "trackerTotal": 1206,
-    "submittedTonight": 13
+    "trackerTotal": 1213,
+    "submittedTonight": 20
   },
   "urgent": [
     {
@@ -326,6 +326,13 @@
     }
   ],
   "recentSubmitted": [
+    { "id": "WF-0102-13", "company": "Gridbricks", "role": "Full Stack Software Engineer (Remote India, 0 yr)", "comp": "12-50 LPA", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-16", "company": "BotFriday AI", "role": "Full Stack Software Engineer (India, 0 yr)", "comp": "9-12 LPA", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-11", "company": "Embark", "role": "Technical Implementation Associate & Engineer", "comp": "6-10 LPA", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-14", "company": "Westra", "role": "Software Engineer (Full-Stack / AI, Chennai)", "comp": "4.8-9.6 LPA", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-12", "company": "Gridbricks", "role": "Full Stack Software Engineer Intern (Remote Everywhere)", "comp": "3.6-6 LPA", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-17", "company": "Neubizz", "role": "Software Engineer Intern (Bengaluru / Remote)", "comp": "4.2 LPA", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
+    { "id": "WF-0102-15", "company": "vaiu.ai", "role": "Software Engineer - Internship (Remote Everywhere)", "comp": "Intern", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
     { "id": "LI-WL-0102-01", "company": "Empower", "role": "Engineer Software (R0064129, Remote - Nationwide India, Backend/APIs)", "comp": "10-22 LPA", "channel": "LinkedIn Watchlist -> Workday", "date": "2027-01-02" },
     { "id": "WF-0102-01", "company": "Vested Finance", "role": "Software Engineer (Remote India)", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
     { "id": "WF-0102-02", "company": "FreightFox", "role": "Java Backend Engineer (0-1 yrs Exp only)", "comp": "Full-Time", "channel": "Wellfound (Confirmed)", "date": "2027-01-02" },
