@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T14:07:00+05:30",
+  "updatedAt": "2027-01-02T18:36:00+05:30",
   "owner": "Aditya Bhadade",
   "trackerUrl": "https://docs.google.com/spreadsheets/d/1mE12ESocP1Ulmy6Jj52F-Jv8_7yxTtVOSRcuAH1JOck/edit?gid=97707784#gid=97707784",
   "stats": {
     "urgentCount": 9,
-    "captchaBlockedCount": 7,
+    "captchaBlockedCount": 8,
     "atsPendingCount": 14,
-    "trackerTotal": 1213,
+    "trackerTotal": 1217,
     "submittedTonight": 20
   },
   "urgent": [
@@ -180,6 +180,15 @@
     }
   ],
   "blocked": [
+    {
+      "id": "LI-FEED-0102-03",
+      "company": "Reliance Jio",
+      "role": "Software Development Engineer I (88026865, Mumbai, 0-3 yr)",
+      "comp": "Full-Time",
+      "blockerType": "CAPTCHA",
+      "blocker": "Jio Careers registration pre-filled in dedicated Chrome (9223) (password logged in portal_credentials.md); enter visual CAPTCHA, register, and apply to SDE-1 (88026865).",
+      "url": "https://careers.jio.com/frmjobdescription.aspx?JBTITLE=1o760psFX7hx7xSSGHyvkw==&jbID=l55aHT3D3EdS5f3B8aShWw==&funcCode=am1AraTXtX4/W/EJK6dzzw=="
+    },
     {
       "id": "LI-FEED-0102-02",
       "company": "Accenture",
